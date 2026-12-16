@@ -1,0 +1,62 @@
+{
+  "comunidade": "Coletivo Ponte (fictício)",
+  "dimensoes": [
+    {
+      "nome": "Acolhimento",
+      "nota": 4.2,
+      "respostas": 48
+    },
+    {
+      "nome": "Voz e participação",
+      "nota": 3.1,
+      "respostas": 45
+    },
+    {
+      "nome": "Acessibilidade",
+      "nota": 2.6,
+      "respostas": 39
+    },
+    {
+      "nome": "Representatividade",
+      "nota": 3.8,
+      "respostas": 44
+    },
+    {
+      "nome": "Segurança psicológica",
+      "nota": 4.0,
+      "respostas": 46
+    },
+    {
+      "nome": "Pertencimento",
+      "nota": 4.4,
+      "respostas": 50
+    }
+  ],
+  "praticas": [
+    {
+      "nome": "Código de conduta publicado",
+      "categoria": "convivência",
+      "adotada": true
+    },
+    {
+      "nome": "Legendas nos encontros online",
+      "categoria": "acessibilidade",
+      "adotada": true
+    },
+    {
+      "nome": "Intérprete de Libras nos eventos grandes",
+      "categoria": "acessibilidade",
+      "adotada": false
+    },
+    {
+      "nome": "Rodízio de facilitação",
+      "categoria": "participação",
+      "adotada": true
+    },
+    {
+      "nome": "Pauta aberta com registro de falas",
+      "categoria": "participação",
+      "adotada": false
+    }
+  ]
+}
