@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="384" viewBox="0 0 880 384">
+<rect width="880" height="384" fill="#050505"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f43f5e"/><stop offset=".25" stop-color="#f59e0b"/><stop offset=".5" stop-color="#84cc16"/><stop offset=".75" stop-color="#06b6d4"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fafafa">Pulso de pertencimento por dimensão</text>
+<text x="36" y="76" font-family="sans-serif" font-size="14" fill="#a3a3a3">Coletivo Ponte (fictício) · índice 74.5/100 (demo offline)</text>
+<text x="36" y="124" font-family="sans-serif" font-size="15" fill="#e5e5e5">Acolhimento</text>
+<rect x="300" y="108" width="430" height="20" rx="10" fill="#262626"/>
+<rect x="300" y="108" width="361" height="20" rx="10" fill="#f43f5e"/>
+<text x="744" y="124" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fafafa">4.2/5</text>
+<text x="36" y="168" font-family="sans-serif" font-size="15" fill="#e5e5e5">Voz e participação</text>
+<rect x="300" y="152" width="430" height="20" rx="10" fill="#262626"/>
+<rect x="300" y="152" width="266" height="20" rx="10" fill="#f59e0b"/>
+<text x="744" y="168" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fafafa">3.1/5</text>
+<text x="36" y="212" font-family="sans-serif" font-size="15" fill="#e5e5e5">Acessibilidade</text>
+<rect x="300" y="196" width="430" height="20" rx="10" fill="#262626"/>
+<rect x="300" y="196" width="223" height="20" rx="10" fill="#84cc16"/>
+<text x="744" y="212" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fafafa">2.6/5</text>
+<text x="36" y="256" font-family="sans-serif" font-size="15" fill="#e5e5e5">Representatividade</text>
+<rect x="300" y="240" width="430" height="20" rx="10" fill="#262626"/>
+<rect x="300" y="240" width="326" height="20" rx="10" fill="#06b6d4"/>
+<text x="744" y="256" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fafafa">3.8/5</text>
+<text x="36" y="300" font-family="sans-serif" font-size="15" fill="#e5e5e5">Segurança psicológica</text>
+<rect x="300" y="284" width="430" height="20" rx="10" fill="#262626"/>
+<rect x="300" y="284" width="344" height="20" rx="10" fill="#8b5cf6"/>
+<text x="744" y="300" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fafafa">4.0/5</text>
+<text x="36" y="344" font-family="sans-serif" font-size="15" fill="#e5e5e5">Pertencimento</text>
+<rect x="300" y="328" width="430" height="20" rx="10" fill="#262626"/>
+<rect x="300" y="328" width="378" height="20" rx="10" fill="#ec4899"/>
+<text x="744" y="344" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fafafa">4.4/5</text>
+</svg>
